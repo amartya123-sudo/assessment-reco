@@ -1,0 +1,14 @@
+fastapi 
+uvicorn
+openai
+llama-index
+langchain
+langchain-openai
+faiss-cpu
+beautifulsoup4 
+requests
+pydantic
+python-dotenv
+llama-index-vector-stores-faiss
+llama-index-embeddings-azure-openai
+llama-index-llms-azure-openai
